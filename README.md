@@ -1,5 +1,7 @@
 # Wafer Thermal Analyzer
 
+**English** | [繁體中文](README.zh-TW.md)
+
 A desktop tool for checking temperature uniformity on a heated wafer chuck, using readings from a thermal probe wafer (a wafer with temperature sensors at known positions).
 
 You paste the readings from a spreadsheet. The tool checks whether each sensor has reached steady state, fits a low-order temperature model to the wafer, reports what it finds, and keeps every run in a local database so slow changes show up over weeks.
